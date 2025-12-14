@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سامانه جذب هنرجو - MVP</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; direction: rtl; margin: 0; padding: 0; background: #f5f5f5; }
+        header, footer { background: #2c3e50; color: white; padding: 10px 20px; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; }
+        .container { padding: 20px; }
+        .card { background: white; padding: 15px; margin: 10px 0; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .button { background: #3498db; color: white; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; }
+        .button:hover { background: #2980b9; }
+        input, select { padding: 8px; width: 100%; margin: 5px 0; border-radius: 5px; border: 1px solid #ccc; }
+        .flex { display: flex; justify-content: space-between; flex-wrap: wrap; }
+        .half { width: 48%; }
+        h2 { margin-top: 0; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>سامانه جذب هنرجو</h1>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#institutes">آموزشگاه‌ها</a>
+        <a href="#courses">رشته‌ها</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس با ما</a>
+        <a href="#login">ورود/ثبت‌نام</a>
+    </nav>
+</header>
+
+<div class="container" id="home">
+    <h2>جستجوی آموزشگاه</h2>
+    <div class="flex">
+        <div class="half"><input type="text" placeholder="شهر"></div>
+        <div class="half">
+            <select>
+                <option>همه رشته‌ها</option>
+                <option>موسیقی</option>
+                <option>نقاشی</option>
+            </select>
+        </div>
+    </div>
+    <button class="button">جستجو</button>
+</div>
+
+<div class="container" id="institutes">
+    <h2>آموزشگاه‌های پیشنهادی</h2>
+    <div class="card">
+        <h3>آموزشگاه هنر نو</h3>
+        <p>رشته‌ها: موسیقی، نقاشی</p>
+        <p>بازه شهریه: 2-3 میلیون</p>
+        <button class="button">مشاهده جزئیات</button>
+    </div>
+    <div class="card">
+        <h3>آموزشگاه رنگ و ساز</h3>
+        <p>رشته‌ها: موسیقی، نقاشی</p>
+        <p>بازه شهریه: 1.5-2.5 میلیون</p>
+        <button class="button">مشاهده جزئیات</button>
+    </div>
+</div>
+
+<div class="container" id="institute-detail">
+    <h2>جزئیات آموزشگاه هنر نو</h2>
+    <p>آدرس: تهران، خیابان هنر</p>
+    <p>رشته‌ها: موسیقی، نقاشی</p>
+    <p>اساتید: استاد الف، استاد ب</p>
+    <p>بازه شهریه: 2-3 میلیون</p>
+    <button class="button" onclick="document.getElementById('lead-form').scrollIntoView()">درخواست مشاوره</button>
+</div>
+
+<div class="container" id="lead-form">
+    <h2>فرم درخواست مشاوره</h2>
+    <input type="text" placeholder="نام و نام خانوادگی">
+    <input type="text" placeholder="شماره موبایل">
+    <select>
+        <option>رشته مورد علاقه</option>
+        <option>موسیقی</option>
+        <option>نقاشی</option>
+    </select>
+    <button class="button">ارسال درخواست</button>
+</div>
+
+<div class="container" id="institute-panel">
+    <h2>پنل آموزشگاه</h2>
+    <div class="card">
+        <h3>لیست لیدها</h3>
+        <p>لید 1: هنرجوی علاقه‌مند به موسیقی</p>
+        <p>وضعیت: در انتظار تماس</p>
+        <p>لید 2: هنرجوی علاقه‌مند به نقاشی</p>
+        <p>وضعیت: تماس گرفته شد</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 سامانه جذب هنرجو</p>
+</footer>
+
+</body>
+</html>
